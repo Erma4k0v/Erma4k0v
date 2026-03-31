@@ -3,7 +3,7 @@
 **Разработчик систем автоматизации / IoT-инженер** из Москвы.  
 Специализируюсь на Crestron, KNX, Python/Java, интеграции оборудования и Docker.
 
-📫 Контакты: +7 (920) 323-43-77 | levermackov78390@gmail.com
+📫 Контакты: levermachkov666@gmail.com | levermackov78390@gmail.com
 
 ## 💡 Навыки
 - Crestron SIMPL+, KNX, Modbus, REST API  
